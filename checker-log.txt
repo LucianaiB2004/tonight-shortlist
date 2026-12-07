@@ -1,0 +1,27 @@
+# Official checker command and output
+# Asia/Shanghai 2026-12-06
+# Note: Skill.md / pretest zip unchanged after video rewrite; log retained from last official run.
+node /workspace/act/ugreen-nas-2026-evidence/kit/extracted/uliya-skill-kit/scripts/check-skill.mjs /workspace/act/ugreen-nas-2026-deliverables/tonight-shortlist
+
+{
+  "checkFormatVersion": "2.0.0",
+  "status": "static-pass",
+  "target": {
+    "skillName": "tonight-shortlist"
+  },
+  "catalog": {
+    "checkedVersion": "2.2.0"
+  },
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f7b14f1d80b956eaf0f097293da0b85a631bdd94b6d801752ae4eb005c4ae575"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 0
+  },
+  "diagnostics": []
+}
